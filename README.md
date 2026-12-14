@@ -1,4 +1,4 @@
-# Hi, I'm Mohamad Parsa Saffar 👋
+# Hi, I'm Mohamad Parsa 👋
 
 Software Developer & Embedded Systems Enthusiast focused on **Python/Django**, **ESP32-S3** hardware development, and **Edge AI / TinyML**.
 
