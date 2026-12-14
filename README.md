@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mohamad Parsa Saffar 👋
 
-<!--
-**mohamadparsasaffar/mohamadparsasaffar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer & Embedded Systems Enthusiast focused on **Python/Django**, **ESP32-S3** hardware development, and **Edge AI / TinyML**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 💻 **Software Development:** Building reliable backend services and automation tools with **Python** and **Django**.
+- 🔌 **Embedded Systems:** Designing firmware and wireless/IoT prototypes on **ESP32 / ESP32-S3** and **Arduino** (`C/C++`).
+- 🧠 **Edge AI & TinyML:** Exploring on-device machine learning and efficient inference on resource-constrained microcontrollers.
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, C, C++, SQL
+- **Backend & Web:** Django, REST APIs, SMTP/Automation
+- **Embedded & Hardware:** ESP32-S3, ESP32, Arduino, Wi-Fi / IoT Protocols
+- **AI & ML:** Edge AI, TinyML, Embedded Inference
+- **Tools:** Git, GitHub, Linux
+
+---
+
+### 📌 Featured Repositories
+- **[`esp32_deauter`](/mohamadparsasaffar/esp32_deauter)** — ESP32-based Wi-Fi deauthentication and network security testing tool with a built-in web control panel *(C++ / Arduino, educational purposes only)*.
+- **[`my-program-`](/mohamadparsasaffar/my-program-)** — Lightweight Python SMTP email sender utility using `smtplib` and `email.mime` with STARTTLS encryption *(Python)*.
+
+---
+
+### 📫 Contact
+- **Email:** mo.saffar.sb@gmail.com
+- **GitHub:** `@mohamadparsasaffar`
