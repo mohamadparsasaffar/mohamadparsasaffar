@@ -21,7 +21,7 @@ Software Developer & Embedded Systems Enthusiast focused on **Python/Django**, *
 ---
 
 ### 📌 Featured Repositories
-- **[`pp`](/mohamadparsasaffar/pp)** — Interactive ESP32-S3 smart desk companion (DeskPet-S3) with 128×64 OLED eye morphing, MPU6050 motion sensing, capacitive touch, FreeRTOS dual-core tasks, WebSocket PWA dashboard, and Web OTA *(C++ / Arduino)*.
+- **[`esp32-s3-desk-pet`](/mohamadparsasaffar/esp32-s3-desk-pet)** — Interactive ESP32-S3 smart desk companion (DeskPet-S3) with 128×64 OLED eye morphing, MPU6050 motion sensing, capacitive touch, FreeRTOS dual-core tasks, WebSocket PWA dashboard, and Web OTA *(C++ / Arduino)*.
 - **[`esp32_deauter`](/mohamadparsasaffar/esp32_deauter)** — ESP32-based Wi-Fi deauthentication and network security testing tool with a built-in web control panel *(C++ / Arduino, educational purposes only)*.
 - **[`my-program-`](/mohamadparsasaffar/my-program-)** — Lightweight Python SMTP email sender utility using `smtplib` and `email.mime` with STARTTLS encryption *(Python)*.
 
